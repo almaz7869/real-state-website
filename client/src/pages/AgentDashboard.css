@@ -1,0 +1,75 @@
+.agent-dashboard { padding: 40px 24px 80px; }
+.agent-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.agent-tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--ink-12);
+}
+.agent-tabs button {
+  background: none;
+  border: none;
+  padding: 10px 18px;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-40);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+.agent-tabs button.is-active { color: var(--ink); border-color: var(--verdigris); }
+
+.agent-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--plaster-raised);
+  border: 1px solid var(--ink-12);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.agent-table th, .agent-table td {
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--ink-12);
+  font-size: 0.88rem;
+}
+.agent-table th {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-40);
+}
+.agent-table tr:last-child td { border-bottom: none; }
+.agent-table-actions { display: flex; gap: 8px; }
+
+.agent-inquiries { display: flex; flex-direction: column; gap: 14px; }
+.agent-inquiry-card { padding: 18px 20px; }
+.agent-inquiry-top { display: flex; justify-content: space-between; margin-bottom: 6px; }
+.agent-inquiry-meta { display: flex; gap: 16px; font-size: 0.8rem; color: var(--ink-40); }
+
+@media (max-width: 720px) {
+  .agent-table { display: block; overflow-x: auto; }
+}
+
+.agent-image-preview {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.agent-image-preview img {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--ink-12);
+}

@@ -1,0 +1,32 @@
+.home-hero {
+  background: var(--ink);
+  color: var(--plaster);
+  padding: 72px 0 90px;
+}
+.home-hero-inner { max-width: 720px; }
+.home-hero .stamp { color: var(--brass); }
+.home-hero h1 { color: var(--plaster-raised); margin-top: 10px; }
+.home-hero-sub {
+  color: rgba(237, 232, 222, 0.7);
+  font-size: 1.05rem;
+  max-width: 520px;
+  margin-bottom: 36px;
+}
+
+.home-hero-search { max-width: 640px; }
+.home-hero-search .search-filters {
+  background: var(--plaster-raised);
+}
+
+.home-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 32px;
+  padding: 56px 24px;
+}
+.home-stat .price { font-size: 2rem; display: block; margin-bottom: 6px; }
+.home-stat p { margin: 0; font-size: 0.88rem; }
+
+@media (max-width: 640px) {
+  .home-hero { padding: 48px 0 60px; }
+}

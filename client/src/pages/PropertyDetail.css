@@ -1,0 +1,80 @@
+.property-detail { padding: 32px 24px 80px; }
+.property-detail-back { display: inline-block; margin-bottom: 20px; color: var(--ink-70); }
+
+.property-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+.property-detail-location { color: var(--ink-40); font-size: 0.95rem; }
+.property-detail-price-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+.price-lg { font-size: 1.6rem; }
+.is-favorited { border-color: var(--danger); color: var(--danger); }
+
+.property-detail-gallery { margin-bottom: 40px; }
+.gallery-main {
+  aspect-ratio: 16 / 9;
+  background: var(--stone);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+.gallery-main img { width: 100%; height: 100%; object-fit: cover; }
+.gallery-thumbs { display: flex; gap: 8px; overflow-x: auto; }
+.gallery-thumb {
+  border: 2px solid transparent;
+  border-radius: var(--radius-sm);
+  padding: 0;
+  cursor: pointer;
+  width: 80px;
+  height: 56px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: none;
+}
+.gallery-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gallery-thumb.is-active { border-color: var(--verdigris); }
+.gallery-empty {
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--stone);
+  border-radius: var(--radius-md);
+}
+
+.property-detail-grid {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+.property-detail-main section { margin-bottom: 36px; }
+
+.property-detail-specs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px;
+  background: var(--plaster-raised);
+  border: 1px solid var(--ink-12);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+.spec-item { display: flex; flex-direction: column; gap: 4px; }
+.spec-item strong { font-family: var(--font-mono); font-size: 1.1rem; }
+
+.property-detail-inquiry { position: sticky; top: 90px; }
+.property-detail-agent-name { font-size: 0.85rem; margin-bottom: 16px; }
+
+@media (max-width: 880px) {
+  .property-detail-grid { grid-template-columns: 1fr; }
+  .property-detail-inquiry { position: static; }
+}
